@@ -1,7 +1,7 @@
-package main
+package main  //untuk mandeklarasi awal pogram
 
-import "fmt"
+import "fmt"  //digunakan untuk import 	package berformat teks
 
-func main() {
-    fmt.Println("Hello, Dunia")
+func main() {  //awal eksekusi program
+    fmt.Println("Hello, Dunia") //digunakan untuk mencetak teks ke layar
 }
