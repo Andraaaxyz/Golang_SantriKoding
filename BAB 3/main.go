@@ -5,6 +5,7 @@
 package main
 
 import "fmt"
+
 func main() {
 var nama string = "Andra Ahmad"
 var umur int = 17
