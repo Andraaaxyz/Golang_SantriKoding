@@ -45,4 +45,7 @@ func main() {
 	var grades int = 90
 	grades = 80
 	fmt.Println("Grades : ", grades)
+
+	//deklarasi variabel diluar
+	fmt.Print("Versi : ", version)
 }
